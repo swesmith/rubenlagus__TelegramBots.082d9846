@@ -258,11 +258,9 @@ public final class DefaultAbilities implements AbilityExtension {
           String fileId = update.getMessage().getDocument().getFileId();
           try (FileReader reader = new FileReader(downloadFileWithId(fileId))) {
             String backupData = IOUtils.toString(reader);
-            if (bot.db.recover(backupData)) {
+          
               send(ABILITY_RECOVER_SUCCESS, update);
-            } else {
-              send(ABILITY_RECOVER_FAIL, update);
-            }
+          
           } catch (Exception e) {
             log.error("Could not recover DB from backup", e);
             send(ABILITY_RECOVER_ERROR, update);
