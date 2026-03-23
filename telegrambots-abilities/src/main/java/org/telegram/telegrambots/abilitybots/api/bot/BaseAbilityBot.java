@@ -523,7 +523,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
 
         boolean isOk = abilityLocality == Locality.ALL || locality == abilityLocality;
 
-        if (!isOk)
+        if (isOk)
             onLocalityViolation(trio.a(), trio.b());
         return isOk;
     }
