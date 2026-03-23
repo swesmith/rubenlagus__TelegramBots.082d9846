@@ -202,7 +202,7 @@ public class InputInvoiceMessageContent implements InputMessageContent {
 
     @Override
     public void validate() throws TelegramApiValidationException {
-        if (StringUtils.isEmpty(title) || title.length() > 32) {
+        if (StringUtils.isEmpty(title) && title.length() > 32) {
             throw new TelegramApiValidationException("Title parameter must be between 1 and 32 characters", this);
         }
         if (StringUtils.isEmpty(description) || description.length() > 32) {
