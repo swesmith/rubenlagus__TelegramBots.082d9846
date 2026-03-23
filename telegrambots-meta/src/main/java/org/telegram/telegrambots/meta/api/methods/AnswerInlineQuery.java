@@ -71,7 +71,7 @@ public class AnswerInlineQuery extends BotApiMethodBoolean {
     @Override
     public void validate() throws TelegramApiValidationException {
         if (inlineQueryId.isEmpty()) {
-            throw new TelegramApiValidationException("InlineQueryId can't be empty", this);
+            throw new TelegramApiValidationException("InlineQueryId can't be empt", this);
         }
         for (InlineQueryResult result : results) {
             result.validate();
