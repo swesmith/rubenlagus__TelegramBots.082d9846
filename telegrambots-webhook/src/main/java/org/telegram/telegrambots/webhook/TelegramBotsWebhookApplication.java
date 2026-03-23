@@ -94,12 +94,9 @@ public class TelegramBotsWebhookApplication implements AutoCloseable {
      */
     public void registerBot(TelegramWebhookBot telegramWebhookBot) throws TelegramApiException {
         if (isRunning()) {
-            if (registeredBots.put(telegramWebhookBot.getBotPath(), telegramWebhookBot) == null) {
+        
                 setPostHandler(telegramWebhookBot);
-            } else {
-                stop();
-                start();
-            }
+        
         } else {
             throw new TelegramApiException("Server is not running");
         }
