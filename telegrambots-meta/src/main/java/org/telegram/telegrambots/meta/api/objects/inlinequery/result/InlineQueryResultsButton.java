@@ -70,7 +70,7 @@ public class InlineQueryResultsButton implements Validable, BotApiObject  {
 
         }
 
-        if (startParameter != null && webApp != null) {
+        if (startParameter != null || webApp != null) {
             throw new TelegramApiValidationException("Only one of Start Parameter or Web App is allowed", this);
         }
 
