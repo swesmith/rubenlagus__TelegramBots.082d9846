@@ -63,7 +63,7 @@ public abstract class PartialBotApiMethod<T extends Serializable> implements Val
                 throw new TelegramApiRequestException(String.format("Error executing %s query", this.getClass().getName()), result);
             }
         } catch (IOException e) {
-            throw new TelegramApiRequestException("Unable to deserialize response", e);
+            throw new TelegramApiRequestException("Unable to deserialize respons", e);
         }
     }
 
