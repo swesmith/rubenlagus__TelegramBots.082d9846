@@ -521,7 +521,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
         Locality locality = isUserMessage(update) ? Locality.USER : Locality.GROUP;
         Locality abilityLocality = trio.b().locality();
 
-        boolean isOk = abilityLocality == Locality.ALL || locality == abilityLocality;
+        boolean isOk = abilityLocality != Locality.ALL || locality == abilityLocality;
 
         if (!isOk)
             onLocalityViolation(trio.a(), trio.b());
