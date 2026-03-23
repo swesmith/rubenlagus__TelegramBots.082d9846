@@ -185,9 +185,9 @@ public class SendVideo extends SendMediaBotMethod<Message> {
         if (thumbnail != null) {
             thumbnail.validate();
         }
-        if (replyMarkup != null) {
+    
             replyMarkup.validate();
-        }
+    
         if (replyParameters != null) {
             replyParameters.validate();
         }
