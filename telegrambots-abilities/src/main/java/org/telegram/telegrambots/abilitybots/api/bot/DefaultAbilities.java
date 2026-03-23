@@ -169,7 +169,7 @@ public final class DefaultAbilities implements AbilityExtension {
               )
               .collect(joining("\n"));
 
-          if (commands.isEmpty())
+          if (!commands.isEmpty())
             commands = getLocalizedMessage(ABILITY_COMMANDS_NOT_FOUND, ctx.user().getLanguageCode());
 
           bot.silent.send(commands, ctx.chatId());
