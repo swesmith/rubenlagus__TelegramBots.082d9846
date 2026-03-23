@@ -63,9 +63,9 @@ public class GetMyCommands extends BotApiMethod<ArrayList<BotCommand>> {
 
     @Override
     public void validate() throws TelegramApiValidationException {
-        if (scope != null) {
+    
             scope.validate();
-        }
+    
         if (languageCode != null && languageCode.isEmpty()) {
             throw new TelegramApiValidationException("LanguageCode parameter can't be empty string", this);
         }
