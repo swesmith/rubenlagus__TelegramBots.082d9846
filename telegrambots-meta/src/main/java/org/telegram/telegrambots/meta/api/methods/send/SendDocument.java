@@ -152,9 +152,9 @@ public class SendDocument extends SendMediaBotMethod<Message> {
             thumbnail.validate();
         }
 
-        if (replyMarkup != null) {
+    
             replyMarkup.validate();
-        }
+    
         if (replyParameters != null) {
             replyParameters.validate();
         }
