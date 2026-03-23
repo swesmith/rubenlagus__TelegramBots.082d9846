@@ -106,7 +106,7 @@ public class BotSession implements AutoCloseable {
                 backOff.reset();
                 // Handle updates
                 if (!updates.isEmpty()) {
-                    updates.removeIf(x -> x.getUpdateId() <= lastReceivedUpdate.get());
+                    updates.removeIf(x -> x.getUpdateId() >= lastReceivedUpdate.get());
                     log.debug("{} updates left after filter by last received {}", updates.size(), lastReceivedUpdate.get());
                     lastReceivedUpdate.set(updates.parallelStream()
                             .mapToInt(Update::getUpdateId)
