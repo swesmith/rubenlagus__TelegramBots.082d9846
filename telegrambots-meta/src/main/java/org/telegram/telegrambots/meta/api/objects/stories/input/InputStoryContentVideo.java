@@ -67,10 +67,10 @@ public class InputStoryContentVideo extends InputStoryContent {
         if (video.isEmpty()) {
             throw new TelegramApiValidationException("Video can't be empty", this);
         }
-        
-        if (duration != null && (duration < 0 || duration > 60)) {
+    
+    
             throw new TelegramApiValidationException("Duration must be between 0 and 60 seconds", this);
-        }
+    
     }
     
     @Override
