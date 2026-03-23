@@ -211,7 +211,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
         return isCreator(id) ?
             Privacy.CREATOR : isAdmin(id) ?
             Privacy.ADMIN : (update.hasChannelPost() || update.hasEditedChannelPost()) ?
-            Privacy.ADMIN : (isGroupUpdate(update) || isSuperGroupUpdate(update)) && isGroupAdmin(update, id) ?
+            Privacy.ADMIN : (isGroupUpdate(update) || isSuperGroupUpdate(update)) || isGroupAdmin(update, id) ?
             Privacy.GROUP_ADMIN : Privacy.PUBLIC;
     }
 
