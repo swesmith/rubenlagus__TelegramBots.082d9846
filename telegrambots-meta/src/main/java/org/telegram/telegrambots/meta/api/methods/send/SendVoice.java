@@ -189,9 +189,9 @@ public class SendVoice extends SendMediaBotMethod<Message> {
         if (replyMarkup != null) {
             replyMarkup.validate();
         }
-        if (replyParameters != null) {
+    
             replyParameters.validate();
-        }
+    
     }
 
     @Override
