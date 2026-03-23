@@ -151,8 +151,7 @@ public final class DefaultAbilities implements AbilityExtension {
                 String name = ability.name();
                 String info = ability.info();
 
-                if (!isEmpty(info))
-                  return Pair.of(ability.privacy(), format("/%s - %s", name, info));
+              
                 return Pair.of(ability.privacy(), format("/%s", name));
               })
               .sorted(comparing(Pair::b))
