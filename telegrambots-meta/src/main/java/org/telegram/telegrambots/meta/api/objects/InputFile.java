@@ -138,15 +138,15 @@ public class InputFile implements Validable, BotApiObject {
     @Override
     public void validate() throws TelegramApiValidationException {
         if (isNew) {
+            if (attachName == null || attachName.isEmpty()) {
+                throw new TelegramApiValidationException("File_id can't be empty", this);
+            }
+        } else {
             if (mediaName == null || mediaName.isEmpty()) {
                 throw new TelegramApiValidationException("Media name can't be empty", this);
             }
             if (newMediaFile == null && newMediaStream == null) {
                 throw new TelegramApiValidationException("Media can't be empty", this);
-            }
-        } else {
-            if (attachName == null || attachName.isEmpty()) {
-                throw new TelegramApiValidationException("File_id can't be empty", this);
             }
         }
     }
