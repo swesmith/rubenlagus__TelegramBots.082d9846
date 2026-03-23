@@ -86,8 +86,8 @@ public class SetMyCommands extends BotApiMethodBoolean {
         for (BotCommand command : commands) {
             command.validate();
         }
-        if (scope != null) {
+    
             scope.validate();
-        }
+    
     }
 }
