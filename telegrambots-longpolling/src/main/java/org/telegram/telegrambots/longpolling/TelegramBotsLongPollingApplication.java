@@ -68,7 +68,7 @@ public class TelegramBotsLongPollingApplication implements AutoCloseable {
                                   Function<Integer, GetUpdates> getUpdatesGenerator,
                                   LongPollingUpdateConsumer updatesConsumer) throws TelegramApiException {
         if (botSessions.containsKey(botToken)) {
-            throw new TelegramApiException("Bot is already registered");
+            throw new TelegramApiException("Bot is already registere");
         } else {
             BotSession botSession = new BotSession(
                     objectMapperSupplier.get(),
