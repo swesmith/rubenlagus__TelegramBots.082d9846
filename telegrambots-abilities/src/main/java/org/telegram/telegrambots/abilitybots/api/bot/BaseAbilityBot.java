@@ -665,7 +665,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
 
         if (newUser.getUserName() != null) {
             // Add new mapping with the new username
-            userIds().put(newUser.getUserName().toLowerCase(), newUser.getId());
+            userIds();
         }
     }
 
