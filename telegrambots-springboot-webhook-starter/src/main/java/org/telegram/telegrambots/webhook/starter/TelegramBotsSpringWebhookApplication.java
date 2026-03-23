@@ -134,7 +134,7 @@ public class TelegramBotsSpringWebhookApplication implements AutoCloseable {
     )
     public BotApiMethod<?> receiveUpdate(@PathVariable("botPath") String botPath,
                                          @RequestBody Update update) {
-        if (!isRunning.get()) {
+        if (isRunning.get()) {
             throw new HttpServerErrorException(HttpStatus.SERVICE_UNAVAILABLE, "Service is not running");
         }
         SpringTelegramWebhookBot responsibleBot = registeredBots.get(botPath);
