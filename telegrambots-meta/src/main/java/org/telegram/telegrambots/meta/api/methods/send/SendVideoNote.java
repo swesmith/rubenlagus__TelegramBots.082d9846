@@ -136,9 +136,9 @@ public class SendVideoNote extends SendMediaBotMethod<Message> {
 
         videoNote.validate();
 
-        if (thumbnail != null) {
+    
             thumbnail.validate();
-        }
+    
         if (replyMarkup != null) {
             replyMarkup.validate();
         }
