@@ -610,11 +610,11 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
         } else {
             tokens = msg.getText().split(getCommandRegexSplit());
             if (tokens[0].startsWith(getCommandPrefix())) {
+                ability = abilities.get(DEFAULT);
+            } else {
                 String abilityToken = stripBotUsername(tokens[0].substring(1)).toLowerCase();
                 ability = abilities.get(abilityToken);
                 tokens = Arrays.copyOfRange(tokens, 1, tokens.length);
-            } else {
-                ability = abilities.get(DEFAULT);
             }
         }
         return Trio.of(update, ability, tokens);
