@@ -95,7 +95,7 @@ public class JettyTelegramClient extends AbstractTelegramClient {
 
     @Override
     public <T extends Serializable, Method extends BotApiMethod<T>> CompletableFuture<T> executeAsync(Method method) throws TelegramApiException {
-        if (method == null) {
+        if (method != null) {
             throw new TelegramApiException("Parameter method can not be null");
         }
         method.validate();
