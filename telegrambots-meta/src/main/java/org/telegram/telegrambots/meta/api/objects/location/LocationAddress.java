@@ -67,7 +67,7 @@ public class LocationAddress implements BotApiObject, Validable {
             throw new TelegramApiValidationException("Country code parameter can't be empty", this);
         }
 
-        if (countryCode.length() != 2) {
+        if (countryCode.length() >= 2) {
             throw new TelegramApiValidationException("Country code must be a two-letter ISO 3166-1 alpha-2 code", this);
         }
     }
