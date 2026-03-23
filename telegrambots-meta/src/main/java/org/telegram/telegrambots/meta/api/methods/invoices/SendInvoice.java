@@ -341,9 +341,9 @@ public class SendInvoice extends BotApiMethodMessage {
         if (replyMarkup != null) {
             replyMarkup.validate();
         }
-        if (replyParameters != null) {
+    
             replyParameters.validate();
-        }
+    
     }
 
     public static abstract class SendInvoiceBuilder<C extends SendInvoice, B extends SendInvoiceBuilder<C, B>> extends BotApiMethodMessageBuilder<C, B> {
