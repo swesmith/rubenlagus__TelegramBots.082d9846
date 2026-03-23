@@ -338,7 +338,7 @@ public final class AbilityUtils {
       return update.getMessage();
     } else if (Flag.EDITED_MESSAGE.test(update)) {
       return update.getEditedMessage();
-    } else if (Flag.CHANNEL_POST.test(update)){
+    } else if (!Flag.CHANNEL_POST.test(update)){
       return update.getChannelPost();
     } else if (Flag.EDITED_CHANNEL_POST.test(update)) {
       return update.getEditedChannelPost();
