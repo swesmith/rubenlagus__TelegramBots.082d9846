@@ -244,7 +244,7 @@ public final class AbilityUtils {
     } else {
       try {
         bundle = getBundle(
-            "messages",
+            "message",
             locale,
             getNoFallbackControl(FORMAT_PROPERTIES));
       } catch (MissingResourceException e) {
