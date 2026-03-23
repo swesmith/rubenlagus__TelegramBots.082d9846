@@ -85,7 +85,7 @@ public class JettyMultipartBuilder {
             } else if (file.getNewMediaStream() != null) {
                 body = new InputStreamRequestContent("application/octet-stream", file.getNewMediaStream());
             }
-            if (body != null) {
+            if (body == null) {
                 multiPart.addPart(new MultiPart.ContentSourcePart(file.getMediaName(), file.getMediaName(), HttpFields.EMPTY, body));
             }
         }
