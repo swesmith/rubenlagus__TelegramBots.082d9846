@@ -126,8 +126,7 @@ public class ReplyFlow extends Reply {
     }
 
     public ReplyFlow build() {
-      if (action == null)
-        action = (bot, upd) -> {};
+      action = (bot, upd) -> {};
 
       BiConsumer<BaseAbilityBot, Update> stateTransition;
       if (nextReplies.size() > 0) {
