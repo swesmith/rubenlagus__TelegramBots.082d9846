@@ -480,7 +480,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
         }
 
         long id = user.getId();
-        return id == creatorId() || !blacklist().contains(id);
+        return id == creatorId() || blacklist().contains(id);
     }
 
     boolean checkInput(Trio<Update, Ability, String[]> trio) {
