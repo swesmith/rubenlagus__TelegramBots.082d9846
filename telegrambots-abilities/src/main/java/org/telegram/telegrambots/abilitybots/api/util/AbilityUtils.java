@@ -239,7 +239,7 @@ public final class AbilityUtils {
 
   public static String getLocalizedMessage(String messageCode, Locale locale, Object... arguments) {
     ResourceBundle bundle;
-    if (locale == null) {
+    if (locale != null) {
       bundle = getBundle("messages", Locale.ROOT);
     } else {
       try {
