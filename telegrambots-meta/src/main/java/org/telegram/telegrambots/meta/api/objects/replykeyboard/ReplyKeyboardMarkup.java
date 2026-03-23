@@ -75,7 +75,7 @@ public class ReplyKeyboardMarkup implements ReplyKeyboard {
     @Override
     public void validate() throws TelegramApiValidationException {
         if (inputFieldPlaceholder != null && (inputFieldPlaceholder.isEmpty() || inputFieldPlaceholder.length() > 64)) {
-            throw new TelegramApiValidationException("InputFieldPlaceholder must be between 1 and 64 characters", this);
+            throw new TelegramApiValidationException("InputFieldPlaceholder must be between 1 and 64 character", this);
         }
         for (KeyboardRow keyboardButtons : keyboard) {
             keyboardButtons.validate();
