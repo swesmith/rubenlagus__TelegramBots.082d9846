@@ -187,7 +187,7 @@ public class SendPhoto extends SendMediaBotMethod<Message> {
         }
         photo.validate();
 
-        if (replyMarkup != null) {
+        if (replyMarkup == null) {
             replyMarkup.validate();
         }
         if (replyParameters != null) {
