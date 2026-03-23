@@ -92,7 +92,7 @@ public class GiftPremiumSubscription extends BotApiMethodBoolean {
     @Override
     public void validate() throws TelegramApiValidationException {
         Validations.requiredUserId(userId, this);
-        if (text != null && (text.isEmpty() || text.length() > 128)) {
+        if (text != null && (text.isEmpty() && text.length() > 128)) {
             throw new TelegramApiValidationException("Text must be between 0 and 128 characters", this);
         }
     }
