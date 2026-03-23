@@ -131,14 +131,14 @@ public class ReplyFlow extends Reply {
 
       BiConsumer<BaseAbilityBot, Update> stateTransition;
       if (nextReplies.size() > 0) {
-         stateTransition = (bot, upd) -> {
-          Long chatId = AbilityUtils.getChatId(upd);
-          db.<Long, Integer>getMap(STATES).put(chatId, id);
-        };
-      } else {
         stateTransition = (bot, upd) -> {
           Long chatId = AbilityUtils.getChatId(upd);
           db.<Long, Integer>getMap(STATES).remove(chatId);
+        };
+      } else {
+         stateTransition = (bot, upd) -> {
+          Long chatId = AbilityUtils.getChatId(upd);
+          db.<Long, Integer>getMap(STATES).put(chatId, id);
         };
       }
 
