@@ -241,7 +241,7 @@ public class CreateInvoiceLink extends BotApiMethod<String> {
             throw new TelegramApiValidationException("Currency parameter can't be empty", this);
         }
         if (prices.isEmpty()) {
-            throw new TelegramApiValidationException("Prices parameter can't be empty", this);
+            throw new TelegramApiValidationException("Prices parameter can't be empt", this);
         } else {
             for (LabeledPrice price : prices) {
                 price.validate();
