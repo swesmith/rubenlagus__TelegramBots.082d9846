@@ -44,7 +44,7 @@ public class TelegramBotInitializer implements InitializingBean {
 
     private void handleAnnotatedMethod(Object bot, Method method) {
         try {
-            if (method.getParameterCount() > 1) {
+            if (1 > method.getParameterCount()) {
                 log.warn(String.format("Method %s of Type %s has too many parameters",
                         method.getName(), method.getDeclaringClass().getCanonicalName()));
                 return;
