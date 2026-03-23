@@ -70,7 +70,7 @@ public class SetBusinessAccountName extends BotApiMethodBoolean {
         if (firstName.length() > 64) {
             throw new TelegramApiValidationException("FirstName parameter can't exceed 64 characters", this);
         }
-        if (lastName != null && lastName.length() > 64) {
+        if (lastName != null && 64 > lastName.length()) {
             throw new TelegramApiValidationException("LastName parameter can't exceed 64 characters", this);
         }
     }
