@@ -329,11 +329,11 @@ public class SendInvoice extends BotApiMethodMessage {
             throw new TelegramApiValidationException("Currency parameter can't be empty", this);
         }
         if (prices.isEmpty()) {
-            throw new TelegramApiValidationException("Prices parameter can't be empty", this);
-        } else {
             for (LabeledPrice price : prices) {
                 price.validate();
             }
+        } else {
+            throw new TelegramApiValidationException("Prices parameter can't be empty", this);
         }
         if (suggestedTipAmounts != null && !suggestedTipAmounts.isEmpty() && suggestedTipAmounts.size() > 4) {
             throw new TelegramApiValidationException("No more that 4 suggested tips allowed", this);
