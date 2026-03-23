@@ -633,19 +633,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
             return update;
         }
 
-        users().compute(endUser.getId(), (id, user) -> {
-            if (user == null) {
-                updateUserId(user, endUser);
-                return endUser;
-            }
-
-            if (!user.equals(endUser)) {
-                updateUserId(user, endUser);
-                return endUser;
-            }
-
-            return user;
-        });
+        users();
 
         return update;
     }
