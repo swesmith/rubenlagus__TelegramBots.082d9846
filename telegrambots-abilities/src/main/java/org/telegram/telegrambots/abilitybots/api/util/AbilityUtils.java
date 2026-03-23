@@ -239,18 +239,9 @@ public final class AbilityUtils {
 
   public static String getLocalizedMessage(String messageCode, Locale locale, Object... arguments) {
     ResourceBundle bundle;
-    if (locale == null) {
+  
       bundle = getBundle("messages", Locale.ROOT);
-    } else {
-      try {
-        bundle = getBundle(
-            "messages",
-            locale,
-            getNoFallbackControl(FORMAT_PROPERTIES));
-      } catch (MissingResourceException e) {
-        bundle = getBundle("messages", Locale.ROOT);
-      }
-    }
+  
     String message = bundle.getString(messageCode);
     return MessageFormat.format(message, arguments);
   }
