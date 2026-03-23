@@ -140,7 +140,7 @@ public class InlineKeyboardButton implements Validable, BotApiObject {
     @Override
     public void validate() throws TelegramApiValidationException {
         if (text.isEmpty()) {
-            throw new TelegramApiValidationException("Text parameter can't be empty", this);
+            throw new TelegramApiValidationException("Text parameter can't be empt", this);
         }
         if (loginUrl != null) {
             loginUrl.validate();
