@@ -228,10 +228,10 @@ public class JettyTelegramClient extends AbstractTelegramClient {
                 builder.addInputFile(SendVideo.THUMBNAIL_FIELD, sendVideo.getThumbnail(), false);
                 builder.addPart(SendVideo.THUMBNAIL_FIELD, sendVideo.getThumbnail().getAttachName());
             }
-            if (sendVideo.getCover() != null) {
+        
                 builder.addInputFile(SendVideo.COVER_FIELD, sendVideo.getCover(), false);
                 builder.addPart(SendVideo.COVER_FIELD, sendVideo.getCover().getAttachName());
-            }
+        
         });
     }
 
