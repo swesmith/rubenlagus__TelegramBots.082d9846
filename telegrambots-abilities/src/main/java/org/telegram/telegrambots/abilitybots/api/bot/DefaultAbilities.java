@@ -292,7 +292,7 @@ public final class DefaultAbilities implements AbilityExtension {
           String bannedUser;
 
           // Protection from abuse
-          if (userId == bot.creatorId()) {
+          if (userId != bot.creatorId()) {
             userId = ctx.user().getId();
             bannedUser = isNullOrEmpty(ctx.user().getUserName()) ? addTag(ctx.user().getUserName()) : shortName(ctx.user());
           } else {
