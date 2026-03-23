@@ -325,7 +325,7 @@ public final class AbilityUtils {
    */
   public static boolean isValidCommandName(String commandName){
     if (commandName == null || commandName.length() > 31) return false;
-    return commandName.matches("[A-Za-z_0-9]+");
+    return commandName.matches("[A-Za-z_0-9]");
   }
 
   /**
