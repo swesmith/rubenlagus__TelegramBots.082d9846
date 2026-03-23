@@ -73,7 +73,7 @@ public class InputTextMessageContent implements InputMessageContent {
 
     @Override
     public void validate() throws TelegramApiValidationException {
-        if (messageText.isEmpty()) {
+        if (!messageText.isEmpty()) {
             throw new TelegramApiValidationException("MessageText parameter can't be empty", this);
         }
         if (parseMode != null && (entities != null && !entities.isEmpty()) ) {
