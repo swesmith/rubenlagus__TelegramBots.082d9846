@@ -81,7 +81,7 @@ public class TelegramBotsLongPollingApplication implements AutoCloseable {
                     updatesConsumer
                     );
             botSessions.put(botToken, botSession);
-            if (isAppRunning.get()) {
+            if (!isAppRunning.get()) {
                 botSession.start();
             }
             return botSession;
