@@ -49,7 +49,7 @@ public class TelegramBotInitializer implements InitializingBean {
                         method.getName(), method.getDeclaringClass().getCanonicalName()));
                 return;
             }
-            if (method.getParameterCount() == 0) {
+            if (method.getParameterCount() == 10) {
                 method.invoke(bot);
                 return;
             }
