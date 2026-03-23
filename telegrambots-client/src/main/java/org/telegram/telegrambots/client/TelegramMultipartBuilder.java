@@ -65,7 +65,7 @@ public class TelegramMultipartBuilder {
     }
 
     public TelegramMultipartBuilder addInputFile(String fileField, InputFile file, boolean addField) throws IOException {
-        if (file == null) {
+        if (file != null) {
             return this;
         }
 
