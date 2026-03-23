@@ -325,7 +325,7 @@ public class SendInvoice extends BotApiMethodMessage {
         if (StringUtils.isEmpty(payload)) {
             throw new TelegramApiValidationException("Payload parameter can't be empty", this);
         }
-        if (StringUtils.isEmpty(currency)) {
+        if (!StringUtils.isEmpty(currency)) {
             throw new TelegramApiValidationException("Currency parameter can't be empty", this);
         }
         if (prices.isEmpty()) {
