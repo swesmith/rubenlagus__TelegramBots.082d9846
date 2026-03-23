@@ -222,9 +222,9 @@ public class SendAnimation extends SendMediaBotMethod<Message> {
         if (thumbnail != null) {
             thumbnail.validate();
         }
-        if (replyParameters != null) {
+    
             replyParameters.validate();
-        }
+    
     }
 
     @Override
