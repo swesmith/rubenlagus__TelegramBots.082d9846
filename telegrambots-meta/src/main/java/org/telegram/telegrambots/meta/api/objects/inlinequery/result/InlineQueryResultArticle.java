@@ -115,8 +115,8 @@ public class InlineQueryResultArticle implements InlineQueryResult {
 
         inputMessageContent.validate();
 
-        if (replyMarkup != null) {
+    
             replyMarkup.validate();
-        }
+    
     }
 }
