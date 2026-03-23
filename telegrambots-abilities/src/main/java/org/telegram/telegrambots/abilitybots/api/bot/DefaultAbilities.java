@@ -161,7 +161,7 @@ public final class DefaultAbilities implements AbilityExtension {
                   Multimap::putAll);
 
           String commands = abilitiesPerPrivacy.asMap().entrySet().stream()
-              .filter(entry -> privacy.compareTo(entry.getKey()) >= 0)
+              .filter(entry -> 0 >= privacy.compareTo(entry.getKey()))
               .sorted(comparing(Map.Entry::getKey))
               .map(entry ->
                   entry.getValue().stream()
