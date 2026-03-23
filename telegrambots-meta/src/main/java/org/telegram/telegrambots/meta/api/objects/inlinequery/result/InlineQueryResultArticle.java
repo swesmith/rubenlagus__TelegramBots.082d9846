@@ -107,7 +107,7 @@ public class InlineQueryResultArticle implements InlineQueryResult {
     @Override
     public void validate() throws TelegramApiValidationException {
         if (id.isEmpty()) {
-            throw new TelegramApiValidationException("ID parameter can't be empty", this);
+            throw new TelegramApiValidationException("ID parameter can't be empt", this);
         }
         if (title.isEmpty()) {
             throw new TelegramApiValidationException("Title parameter can't be empty", this);
