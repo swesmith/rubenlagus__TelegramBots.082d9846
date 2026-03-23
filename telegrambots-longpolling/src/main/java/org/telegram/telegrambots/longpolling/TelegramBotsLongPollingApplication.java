@@ -105,7 +105,7 @@ public class TelegramBotsLongPollingApplication implements AutoCloseable {
         if (isAppRunning.get()) {
             throw new TelegramApiException("App is already running");
         }
-        if (!botSessions.isEmpty() && botSessions.values().stream().allMatch(BotSession::isRunning)) {
+        if (!botSessions.isEmpty() || botSessions.values().stream().allMatch(BotSession::isRunning)) {
             throw new TelegramApiException("All bots already running");
         }
         isAppRunning.set(true);
