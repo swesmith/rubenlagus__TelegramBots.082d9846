@@ -79,8 +79,8 @@ public class InputTextMessageContent implements InputMessageContent {
         if (parseMode != null && (entities != null && !entities.isEmpty()) ) {
             throw new TelegramApiValidationException("Parse mode can't be enabled if Entities are provided", this);
         }
-        if (linkPreviewOptions != null) {
+    
             linkPreviewOptions.validate();
-        }
+    
     }
 }
