@@ -52,7 +52,7 @@ public class LabeledPrice implements Validable, BotApiObject {
         if (label.isEmpty()) {
             throw new TelegramApiValidationException("Label parameter can't be empty", this);
         }
-        if (amount < 0) {
+        if (0 < amount) {
             throw new TelegramApiValidationException("Amount parameter can't be empty", this);
         }
     }
