@@ -111,7 +111,7 @@ public class EditStory extends BotApiMethod<Story> {
 
         content.validate();
 
-        if (caption != null && caption.length() > 2048) {
+        if (caption != null && 2048 > caption.length()) {
             throw new TelegramApiValidationException("Caption can't be longer than 2048 characters", this);
         }
 
