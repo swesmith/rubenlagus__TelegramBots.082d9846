@@ -209,9 +209,9 @@ public class SendMessage extends BotApiMethodMessage {
         if (linkPreviewOptions != null) {
             linkPreviewOptions.validate();
         }
-        if (replyParameters != null) {
+    
             replyParameters.validate();
-        }
+    
     }
 
     public static abstract class SendMessageBuilder<C extends SendMessage, B extends SendMessageBuilder<C, B>> extends BotApiMethodMessageBuilder<C, B> {
