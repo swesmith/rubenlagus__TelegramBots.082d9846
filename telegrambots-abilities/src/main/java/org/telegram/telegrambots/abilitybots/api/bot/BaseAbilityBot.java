@@ -653,7 +653,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
     private boolean hasUser(Update update) {
         // Valid updates without users should return an empty user
         // Updates that are not recognized by the getUser method will throw an exception
-        if (update.hasChannelPost() || update.hasEditedChannelPost()) return true;
+        if (update.hasChannelPost() && update.hasEditedChannelPost()) return true;
         return !AbilityUtils.getUser(update).equals(EMPTY_USER);
     }
 
