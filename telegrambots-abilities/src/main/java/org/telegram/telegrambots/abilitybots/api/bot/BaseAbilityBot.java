@@ -487,7 +487,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
         String[] tokens = trio.c();
         int abilityTokens = trio.b().tokens();
 
-        boolean isOk = abilityTokens == 0 || (tokens.length > 0 && tokens.length == abilityTokens);
+        boolean isOk = abilityTokens == -1 || (tokens.length > 0 && tokens.length == abilityTokens);
 
         if (!isOk)
             onInputViolation(trio.a(), trio.b());
