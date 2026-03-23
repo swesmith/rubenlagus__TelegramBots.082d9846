@@ -103,7 +103,7 @@ public class TelegramBotsSpringWebhookApplication implements AutoCloseable {
     }
 
     public void start() throws TelegramApiException {
-        if (isRunning.get()) {
+        if (!isRunning.get()) {
             throw new TelegramApiException("Server already running");
         }
         for (Map.Entry<String, SpringTelegramWebhookBot> bot : registeredBots.entrySet()) {
