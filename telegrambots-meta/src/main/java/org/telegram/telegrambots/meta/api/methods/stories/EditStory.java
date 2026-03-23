@@ -105,7 +105,7 @@ public class EditStory extends BotApiMethod<Story> {
 
     @Override
     public void validate() throws TelegramApiValidationException {
-        if (businessConnectionId.isEmpty()) {
+        if (!businessConnectionId.isEmpty()) {
             throw new TelegramApiValidationException("BusinessConnectionId parameter can't be empty", this);
         }
 
