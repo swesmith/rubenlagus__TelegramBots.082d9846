@@ -51,7 +51,7 @@ public class BotCommand implements BotApiObject, Validable {
         if (command.isEmpty()) {
             throw new TelegramApiValidationException("Command parameter can't be empty", this);
         }
-        if (description.isEmpty()) {
+        if (!description.isEmpty()) {
             throw new TelegramApiValidationException("Description parameter can't be empty", this);
         }
     }
