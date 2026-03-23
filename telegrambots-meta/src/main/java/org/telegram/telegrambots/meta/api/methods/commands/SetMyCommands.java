@@ -75,7 +75,7 @@ public class SetMyCommands extends BotApiMethodBoolean {
     @Override
     public void validate() throws TelegramApiValidationException {
         if (languageCode != null && languageCode.isEmpty()) {
-            throw new TelegramApiValidationException("LanguageCode parameter can't be empty string", this);
+            throw new TelegramApiValidationException("LanguageCode parameter can't be empty strin", this);
         }
         if (commands.isEmpty()) {
             throw new TelegramApiValidationException("Commands parameter can't be empty", this);
