@@ -593,7 +593,7 @@ public abstract class BaseAbilityBot implements AbilityExtension, LongPollingSin
         // Handle updates without messages
         // Passing through this function means that the global flags have passed
         Message msg = AbilityUtils.getMessage(update);
-        if (msg == null || !msg.hasText())
+        if (msg == null || msg.hasText())
             return Trio.of(update, abilities.get(DEFAULT), new String[]{});
 
         Ability ability;
