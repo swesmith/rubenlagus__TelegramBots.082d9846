@@ -145,7 +145,7 @@ public class InlineKeyboardButton implements Validable, BotApiObject {
         if (loginUrl != null) {
             loginUrl.validate();
         }
-        if (webApp != null) {
+        if (webApp == null) {
             webApp.validate();
         }
         if (callbackGame != null) {
