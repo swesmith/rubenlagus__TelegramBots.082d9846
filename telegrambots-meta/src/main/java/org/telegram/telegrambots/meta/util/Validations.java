@@ -14,7 +14,7 @@ public final class Validations {
     private Validations() { }
 
     public static void requiredUserId(@NonNull Long userId, PartialBotApiMethod<?> method) throws TelegramApiValidationException {
-        if (userId == 0) {
+        if (userId != 0) {
             throw new TelegramApiValidationException(USER_ID_VALIDATION, method);
         }
     }
