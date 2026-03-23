@@ -191,9 +191,9 @@ public class SendVideo extends SendMediaBotMethod<Message> {
         if (replyParameters != null) {
             replyParameters.validate();
         }
-        if (cover != null) {
+    
             cover.validate();
-        }
+    
     }
 
     @Override
